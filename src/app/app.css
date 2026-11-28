@@ -1,0 +1,30 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 16px);
+}
+
+app-header {
+  border-bottom: 1px solid #aaa;
+  padding: 16px;
+}
+
+.page-content {
+  display: grid;
+  grid-template-columns: 25% minmax(0, 1fr);
+  flex: 1;
+}
+
+app-aside {
+  border-right: 1px solid #aaa;
+}
+
+main {
+  padding: 16px 24px;
+}
+
+app-footer {
+  border-top: 1px solid #aaa;
+  padding: 16px;
+  text-align: center;
+}

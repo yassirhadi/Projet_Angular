@@ -1,3 +1,15 @@
-<h1>{{ title }}</h1>
-<button type="button" (click)="rename()">Renommer</button>
-<button type="button" (click)="delete()">Supprimer</button>
+<header>
+  <!--
+  <div>
+    <h1>{{ title }}</h1>
+    <button type="button" (click)="rename()">Renommer</button>
+    <button type="button" (click)="delete()">Supprimer</button>
+  </div>
+  -->
+  <div>
+    <h2>Panier</h2>
+    <p>Articles dans le panier : {{ panier.articles().length }}</p>
+    <p>Total du panier : {{ panier.total() }}</p>
+    <button type="button" (click)="panier.vider()">Vider le panier</button>
+  </div>
+</header>

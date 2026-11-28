@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
-import { HomePage } from './home-page/home-page';
-import { AboutPage } from './about-page/about-page';
 import { Header } from './header/header';
-import { TaskList } from './task-list/task-list';
+import { Catalogue } from './catalogue/catalogue';
+import { Footer } from './footer/footer';
+import { Aside } from './aside/aside';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, HomePage, AboutPage, TaskList],
+  imports: [Header, Catalogue, Footer, Aside],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

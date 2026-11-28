@@ -1,0 +1,6 @@
+<h2>Catalogue</h2>
+<div class="produits">
+  @for (produit of produits(); track produit.id) {
+    <app-produit-card [produit]="produit" (ajout)="ajouter($event)" />
+  }
+</div>
