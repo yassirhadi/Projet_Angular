@@ -1,0 +1,16 @@
+<h2>Formulaire</h2>
+<form (ngSubmit)="afficher()">
+  <p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" [(ngModel)]="email" />
+  </p>
+  <p>
+    <label for="nom">Nom</label>
+    <input id="nom" name="nom" type="text" [(ngModel)]="nom" />
+  </p>
+  <button type="submit">Afficher</button>
+</form>
+@if (soumis()) {
+  <p>Email : {{ email() }}</p>
+  <p>Nom : {{ nom() }}</p>
+}
