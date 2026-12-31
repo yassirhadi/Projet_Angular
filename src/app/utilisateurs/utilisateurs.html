@@ -1,0 +1,9 @@
+<h2>Utilisateurs</h2>
+@if (erreur()) {
+  <p>{{ erreur() }}</p>
+}
+<ul>
+  @for (utilisateur of utilisateurs(); track utilisateur.id) {
+    <li>{{ utilisateur.name }} — {{ utilisateur.email }}</li>
+  }
+</ul>
